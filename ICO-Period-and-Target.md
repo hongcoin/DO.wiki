@@ -1,6 +1,9 @@
+_[This is a draft version. The content may change without prior notice before our final announcement. Check out at our Slack channel for latest information.]_
+
+
 The chart shows how we handle the fund in the ICO period, in different conditions.
 
-[[https://github.com/cwlau/DO/blob/update_jul29_6/images/ICO_illustration.png|ICO Illustration]]
+[[https://github.com/hongcoin/DO/blob/master/images/ICO_illustration.png|ICO Illustration]]
 
 There will be initial 30 days of the ICO period. The solid red line indicates the condition when the fund is locked. 
 
