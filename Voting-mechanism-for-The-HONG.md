@@ -1,3 +1,5 @@
+_[This is a draft version. The content may change without prior notice before our final announcement. Check out at our Slack channel for latest information.]_
+
 #Background
 
 The HONG token holders holds the right to participate in every critical decision of the fund in its life cycle. The idea is to let every token holder vote for the decision. There are two kinds of voting in the operation of The HONG fund - (1) Voting on the Blockchain, and (2) Voting outside the Blockchain.
