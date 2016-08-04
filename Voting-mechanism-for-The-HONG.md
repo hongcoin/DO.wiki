@@ -12,17 +12,17 @@ We defined in the HONG Smart Contract to let token holders vote for all the crit
 
 ### The critical actions
 
-**`kickoff`**
+**`kickoff`** -- Target quorum: 25% of token issued
 
 Kickoff the given fiscal year - Authorize management body to start the operation of the fund for the specified fiscal year. The required quorum for passing this voting is 25% of all token issued. Management fee will be issued to Management Body when the voting passes.
 
-**`freeze`**
+**`freeze`** -- Target quorum: 60% of token issued
 
-If token holders are not satisfied with performance of Management Body, they can vote for the `freeze` voting to indicate their preference. When `freeze` quorum exceeds 60%<sup>1</sup> of all token issued, the fund will be immediately suspended. All the available fund in multiple HONG Managed accounts will be transferred to `ReturnAccount` and available for all token holders to extract by `collectReturn()`. However, any fund we allocated to external project cannot be harvested anymore from this point.
+If token holders are not satisfied with performance of Management Body, they can vote for the `freeze()` voting to indicate their preference. When `freezeQuorum` exceeds 60% of all token issued, the fund will be immediately suspended. All the available fund in multiple HONG Managed accounts will be transferred to `ReturnAccount` and available for all token holders to extract by `collectReturn()`. However, any fund we allocated to external project cannot be harvested anymore from this point.
 
-There is `unfreeze()` function to let token holders change their decision after they vote for `freeze()`.
+There is `unfreeze()` function to let token holders change their decision after they vote for `freeze()`. This voting is only effective before `freezeQuorum` is met. Once `freezeQuorum` is met, all fund will be immediately transferred to `ReturnAccount`, which is an irreversible step. `unfreeze()` becomes meaningless after fund was frozen.
 
-**`harvest`**
+**`harvest`** -- Target quorum: 50% of token issued
 
 At the final fiscal year, token holders can vote for `harvest()` to authorize Management Body to collect the reward from external projects to `ReturnAccount`.  The required quorum for passing this voting is 50% of all token issued.  After the fund is collected, management body will unlock the distribution feature to let all token holder collect their fund with `collectReturn()`.
 
@@ -32,4 +32,4 @@ We understand there is some storage limitation with Ethereum blockchain, and eve
 
 ## Note
 
-<sup>1</sup>: We plan to have the value set at around 60%. The value is subject to change before ICO begins.
+We plan to have the target quorum as the stated percentage above. The value is subject to change before ICO begins.
