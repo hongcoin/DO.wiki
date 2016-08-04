@@ -22,8 +22,8 @@ Token holders can extract the return ether after the return is given to the fund
 
 ## How is the fund managed by the token holder
 
-There will be voting on blockchain for critical decision, and voting off-blockchain for less critical decisions. The fund operation will following the decision made by the majority of token holders. More details is available at [Wiki page: _Voting mechanism for The HONG_](https://github.com/hongcoin/DO/wiki/Voting-mechanism-for-The-HONG)
+There will be voting on blockchain for critical decision, and voting off-blockchain for less critical decisions. The fund operation will following the decision made by the majority of token holders. More information is available at [Wiki page: _Voting mechanism for The HONG_](https://github.com/hongcoin/DO/wiki/Voting-mechanism-for-The-HONG)
 
 ## How is the fund being spent in the life-cycle of the HONG
 
-More details is available at [Wiki page: _Money flux in the HONG contract_](https://github.com/hongcoin/DO/wiki/Money-flux-in-the-HONG-contract)
+More information is available at [Wiki page: _Money flux in the HONG contract_](https://github.com/hongcoin/DO/wiki/Money-flux-in-the-HONG-contract)
