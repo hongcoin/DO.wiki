@@ -2,13 +2,13 @@ _[This is a draft version. The content may change without prior notice before ou
 
 #Background
 
-The HONG token holders holds the right to participate in every critical decision of the fund in its life cycle. The idea is to let every token holder vote for the decision. There are two kinds of voting in the operation of The HONG fund - (1) Voting on the Blockchain, and (2) Voting outside the Blockchain.
+Every token holder of the HONG token holds the right to participate in every critical decision of the fund in its life cycle. There are two types of voting in the operation of The HONG fund - (1) Voting on the Blockchain, and (2) Voting outside the Blockchain. We will explain the difference between these two, and why this was designed.
 
 #Voting
 
 ## Voting on the Blockchain
 
-We defined in _The HONG_ Smart Contract to let token holders vote for all the critical decisions of the fund. These critical actions include `kickoff`, `freeze` and `harvest`.
+We defined in the HONG Smart Contract to let token holders vote for all the critical decisions of the fund. These critical actions include `kickoff`, `freeze` and `harvest`. All the voting records will be synchronized with the Ethereum Blockchain, and are transparent to the public.
 
 ### The critical actions
 
@@ -18,7 +18,7 @@ Kickoff the given fiscal year - Authorize management body to start the operation
 
 **`freeze`**
 
-If token holders are not satisfied with performance of Management Body, they can vote for the `freeze` voting to indicate their preference. When `freeze` quorum exceeds 50% of all token issued, the fund will be immediately suspended. All the available fund in multiple HONG Managed accounts will be transferred to `ReturnAccount` and available for all token holders to extract by `collectReturn()`. However, any fund we allocated to external project cannot be harvested anymore from this point.
+If token holders are not satisfied with performance of Management Body, they can vote for the `freeze` voting to indicate their preference. When `freeze` quorum exceeds 60%<sup>1</sup> of all token issued, the fund will be immediately suspended. All the available fund in multiple HONG Managed accounts will be transferred to `ReturnAccount` and available for all token holders to extract by `collectReturn()`. However, any fund we allocated to external project cannot be harvested anymore from this point.
 
 There is `unfreeze()` function to let token holders change their decision after they vote for `freeze()`.
 
@@ -28,4 +28,8 @@ At the final fiscal year, token holders can vote for `harvest()` to authorize Ma
 
 ## Voting outside the Blockchain
 
-We will have a web platform for voting the projects and some daily operations.
+We understand there is some storage limitation with Ethereum blockchain, and everyone needs to spend some Ether to write to the blockchain. We designed the system to have minimum and necessary effort to process with the blockchain. A web platform will be set up for all the off-blockchain voting, including projects voting, and some non-critical operations by the Management Body.
+
+## Note
+
+<sup>1</sup>: We plan to have the value set at around 60%. The value is subject to change before ICO begins.
