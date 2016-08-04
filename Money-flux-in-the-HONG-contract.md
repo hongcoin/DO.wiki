@@ -1,6 +1,6 @@
 _[This is a draft version. The content may change without prior notice before our final announcement. Check out at our Slack channel for latest information.]_
 
-#Overview
+#Abbreviation
 
 In the HONG smart contract, we defined 5 accounts that is managed by the HONG fund. These accounts are:
 - The Main Account  `mainAccount`
