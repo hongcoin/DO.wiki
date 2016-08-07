@@ -8,7 +8,7 @@ Here we list the variables we defined in the contract, with the description to e
 ## How to view contract functions of a contract?
 
 After watching a contract in Mist, you will be able to see the following page. 
-Contract functions are listed under the right session `WRITE TO CONTRACT`:
+Contract functions are listed under the session `WRITE TO CONTRACT`:
 
 [[https://github.com/hongcoin/DO/blob/master/images/contract_detail.PNG]]
 
@@ -111,14 +111,14 @@ Note: when the function is executed to the blockchain, the contract will check w
 
 
 `createTokenProxy(WalletAddress)` - `[HTH]`
-* Ether holder sends ether to exchange some HONG tokens. (?)
+* Ether holder sends ether to exchange some HONG tokens.
 * Note: Ether holders can send ether to `ContractAddress` of the HONG address to purchase HONG tokens.
 
 
 `mgmtIssueBountyToken(WalletAddress)` - `[MB]`
 * Management Body executes this function to issue bounty token to target wallet address given by bounty reward owners.
 * Execution result: 
-  * `balanceOf[`WalletAddress`] increment by the amount of tokens issued.
+  * `balanceOf[WalletAddress]` increment by the amount of tokens issued.
 
 
 ## More about the contract
