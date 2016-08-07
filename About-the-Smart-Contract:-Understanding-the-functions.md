@@ -1,8 +1,8 @@
 # Introduction
 
-In the smart contract, we have defined some variables that controls the execution of in the lifecycle of the contract. The values are visible in the blockchain. Anyone who is watching the contract can check the status of the contract with their Ethereum wallet.
+In the smart contract, we have defined some variables that controls the execution of in the lifecycle of the contract. The values are visible in the blockchain. Anyone who watches the contract can check the status of the contract with their Ethereum wallet.
 
-Here we list the variables we defined in the contract, with the description to each of them. By understanding the definition of the variables, interesting parties can have a clearer idea about how the HONG contract works. 
+Here we list the variables we defined in the contract, with the description to each of them. By understanding the definition of the variables, interested parties can have a clearer idea about how the HONG contract works. 
 
 
 ## How to view contract functions of a contract?
@@ -29,7 +29,7 @@ The functions below are labelled with the corresponding caller type.
 * Not for execution in blockchain `[NE]`
  * State checking functions that should not be called by token holders at any time. There will be no effect to the data in the contract.
 
-Note: when the function is executed to the blockchain, the contract will check whether the caller is eligible to trigger the function or not. If there is any error, it will simply exit the execution without any notification.
+Note: when the function is executed to the blockchain, the contract will check whether the caller is eligible to trigger the function or not. If an error occurs, it will simply exit the execution without any notification.
 
 ## Functions defined in the HONG contract
 
