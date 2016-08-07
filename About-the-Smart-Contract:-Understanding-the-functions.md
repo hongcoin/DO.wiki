@@ -38,7 +38,7 @@ Note: when the function is executed to the blockchain, the contract will check w
 * Condition required:
   * `isHarvestEnabled` is `YES`
 * Execution result: 
-  * 20% of result fund will be transferred to management body wallet, the remaining 80% will be distributed to HONG token holders to claim.
+  * 20% of result ether balance will be transferred to management body wallet, the remaining 80% will be distributed to HONG token holders to claim.
   * Marking `isDistributionReady` to `YES`.
 
 
@@ -87,10 +87,10 @@ Note: when the function is executed to the blockchain, the contract will check w
   * Token holders get ether back based on their token in proportion with total amount of tokens issued.
 
 `freeze()` - `[HTH]`
-* Vote to freeze the fund.
+* Vote to freeze the HONG fund.
 * Execution result: 
   * When the total voter exceeds target quorum, will trigger the following actions:
-    * Fund (ether) in all accounts will be transferred to `ReturnAccount` immediately.
+    * Ether in all HONG managed accounts () will be transferred to `ReturnAccount` immediately.
     * `isDistributionReady` is set to `YES`
 
 
@@ -101,7 +101,7 @@ Note: when the function is executed to the blockchain, the contract will check w
 
   
 `mgmtInvestProject(WalletAddress, Balance)` - `[MB]`
-* Management Body executes this function to send fund to external wallet address for investment, after it is approved by token holders.
+* Management Body executes this function to send ether to external wallet address for investment, after it is approved by token holders.
 * Execution result: 
   * Ether `Balance` will be sent to external `WalletAddress`.
   
