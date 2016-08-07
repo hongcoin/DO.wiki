@@ -1,20 +1,24 @@
 # Introduction
 
-In the smart contract, we have defined some variables that controls the execution of in the lifecycle of the contract. The values are visible in the blockchain. Anyone who is watching the contract can check the status of the contract with their Ethereum wallet.
+In the smart contract, we have defined some variables that controls the execution of in the lifecycle of the contract. The values are visible in the blockchain. Anyone who watches the contract can check the status of the contract with their Ethereum wallet.
 
-Here we list the variables we defined in the contract, with the description to each of them. By understanding the definition of the variables, interesting parties can have a clearer idea about how the HONG contract works. 
+Here we list the variables we defined in the contract, with the description to each of them. By understanding the definition of the variables, interested parties can have a clearer idea about how the HONG contract works. 
 
 
 ## How to view contract variables of a contract?
 
 After watching a contract in Mist, you will be able to see the following page. 
-Contract variables are listed under the **left** session `READ FROM CONTRACT`:
+Contract variables are listed under the session `READ FROM CONTRACT`:
 
 [[https://github.com/hongcoin/DO/blob/master/images/contract_detail.PNG]]
 
 
 
 ## Variables defined in the HONG contract
+
+`weiPerInitialHONG`:
+* The initial price of a HONG token in unit `wei`. This is a constant value of `10**16`.
+
 
 `votedHarvest[_address]`:
 * The amount of tokens that an address has voted for `harvest()`. Paste an wallet address in the text field to lookup the value.
