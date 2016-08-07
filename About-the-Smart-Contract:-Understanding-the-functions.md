@@ -90,7 +90,7 @@ Note: when the function is executed to the blockchain, the contract will check w
 * Vote to freeze the HONG fund.
 * Execution result: 
   * When the total voter exceeds target quorum, will trigger the following actions:
-    * Ether in all HONG managed accounts () will be transferred to `ReturnAccount` immediately.
+    * Ether in all HONG managed accounts (Main account, `extraBalance`, `ManagementFeePoolWallet`, `HONGRewardAccount`) will be transferred to `ReturnAccount` immediately.
     * `isDistributionReady` is set to `YES`
 
 
