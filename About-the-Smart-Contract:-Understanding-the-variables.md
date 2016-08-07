@@ -5,16 +5,16 @@ In the smart contract, we have defined some variables that controls the executio
 Here we list the variables we defined in the contract, with the description to each of them. By understanding the definition of the variables, interesting parties can have a clearer idea about how the HONG contract works. 
 
 
-### How to view contract details of a contract?
+## How to view contract variables of a contract?
 
 After watching a contract in Mist, you will be able to see the following page. 
-Contract variables are listed under the left session `READ FROM CONTRACT`:
+Contract variables are listed under the **left** session `READ FROM CONTRACT`:
 
 [[https://github.com/hongcoin/DO/blob/master/images/contract_detail.PNG]]
 
 
 
-### Variables defined in the HONG contract
+## Variables defined in the HONG contract
 
 `votedHarvest[_address]`:
 * The amount of tokens that an address has voted for `harvest()`. Paste an wallet address in the text field to lookup the value.
@@ -90,12 +90,12 @@ Contract variables are listed under the left session `READ FROM CONTRACT`:
 * This indicates if the condition for `harvest()` is reached. Once it is reached, MB can trigger `mgmtDistribute()` to proceed to the fund distribution process.
 
 
-`supportKickoffQuorum[_address]`:
-* The total amount of tokens that has voted for `kickoff()`.
+`supportKickoffQuorum[_fiscal]`:
+* The total amount of tokens that has voted for `kickoff()` for a specified fiscal year.
 
 
-`isKickoffEnabled`:
-* This indicates `kickoff()` in which fiscal year is approved or not. 
+`isKickoffEnabled[_fiscal]`:
+* This shows whether `kickoff()` in a specified fiscal year is approved or not. 
 
 
 `bountyTokensCreated`:
@@ -117,3 +117,9 @@ Contract variables are listed under the left session `READ FROM CONTRACT`:
 
 `currentFiscalYear`:
 * This indicates which fiscal year it is right now.
+
+
+## More about the contract
+
+- [Wiki page: _About the Smart Contract: Understanding the functions_](https://github.com/hongcoin/DO/wiki/About-the-Smart-Contract:-Understanding-the-functions)
+
