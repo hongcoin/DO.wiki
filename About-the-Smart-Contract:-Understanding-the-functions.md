@@ -89,15 +89,18 @@ Note: when the function is executed to the blockchain, the contract will check w
 `freeze()` - `[HTH]`
 * Vote to freeze the HONG fund.
 * Execution result: 
+  * `votedFreeze[msg.sender]` increment by `balanceOf[WalletAddress]`.
   * When the total voter exceeds target quorum, will trigger the following actions:
     * Ether in all HONG managed accounts (Main account, `extraBalance`, `ManagementFeePoolWallet`, `HONGRewardAccount`) will be transferred to `ReturnAccount` immediately.
-    * `isDistributionReady` is set to `YES`
+    * `isFreezeEnabled` is set to `YES`
 
 
 `unFreeze()` - `[HTH]`
-* Vote to cancel the freeze action. This function will be uneffective once the `freezeQuorum` is reached.
+* Vote to cancel the freeze action. This function will be ineffective once the `freezeQuorum` is reached.
 * Condition required:
   * Caller has to vote for `freeze` before
+* Execution result: 
+  * `votedFreeze[msg.sender]` decrement by `balanceOf[WalletAddress]`.
 
   
 `mgmtInvestProject(WalletAddress, Balance)` - `[MB]`
@@ -108,6 +111,9 @@ Note: when the function is executed to the blockchain, the contract will check w
 
 `transfer(WalletAddress, Balance)` - `[HTH]`
 * Token holders transfer token to other wallet address on Ethereum.
+* Execution result: 
+  * `balanceOf[WalletAddress]` decrement by `Balance`
+  * If the token holder has voted for `kickoff`, `freeze` and `harvest`, the votedQuorum will be deducted by amount of tokens to be transferred.
 
 
 `createTokenProxy(WalletAddress)` - `[HTH]`
