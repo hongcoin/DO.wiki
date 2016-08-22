@@ -23,7 +23,7 @@ Everyone should test with the **latest release version** so that the community c
 
 ## When will I get the bounty tokens from this scheme?
 
-Now we keep the record of everyone’s participation. We will ask you for your wallet address in order to issue bounty tokens to your wallet address once the ICO is started. 
+Now we keep the record of everyone’s participation. We will ask you for your wallet address in order to issue bounty tokens to your wallet address once the ICO starts. 
 
 
 ## More questions?
