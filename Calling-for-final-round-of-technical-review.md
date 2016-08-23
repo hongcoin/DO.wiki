@@ -11,8 +11,8 @@ Everyone should test with the **latest release version** so that the community c
 
 ## Types of report
 
-- Bug/ Missing feature: 100 HONG Tokens will be rewarded after issue is verified
-- Security issue: Up to 300 HONG Tokens will be rewarded after issue is verified. Exact amount will depend on the severity of the issue caused.
+- Bug/ Missing feature: 500 HONG Tokens will be rewarded after issue is verified
+- Security issue: Up to 2000 HONG Tokens will be rewarded after issue is verified. Exact amount will depend on the severity of the issue caused.
 
 ## What is required for a valid bug report
 
