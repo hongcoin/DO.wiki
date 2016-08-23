@@ -9,7 +9,7 @@
 
 ### Bounty Program
 * [Hong Coin Bounty Scheme ver 1.0](https://github.com/hongcoin/DO/wiki/Hong-Coin-Bounty-Scheme-ver-1.0)
-* [Calling for final round of technical review](https://github.com/hongcoin/DO/wiki/Calling-for-final-round-of-technical-review
+* [Calling for final round of technical review](https://github.com/hongcoin/DO/wiki/Calling-for-final-round-of-technical-review)
 
 ### Testing
 * [Deploy your own HONG contract for testing](https://github.com/hongcoin/DO/wiki/Deploy-your-own-HONG-contract-for-testing)
