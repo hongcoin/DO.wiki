@@ -42,7 +42,7 @@ Note: when the function is executed to the blockchain, the contract will check w
   * Marking `isDistributionReady` to `YES`.
 
 
-`kickoff()` - `[HTH]`
+`voteToKickoffFund()` - `[HTH]`
 * Vote to support kickoff the next fiscal year.
 * Execution result: 
   * `supportKickoffQuorum[FiscalYear]` increments by amount of token of the caller for the upcoming fiscal year
@@ -56,7 +56,7 @@ Note: when the function is executed to the blockchain, the contract will check w
       * `isInitialKickoffEnabled` set to `YES`
 
       
-`harvest()` - `[HTH]`
+`voteToHarvestFund()` - `[HTH]`
 * Vote to support harvest of the fund.
 * Execution result: 
   * `supportHarvestQuorum` increments by amount of token of the caller
@@ -65,28 +65,20 @@ Note: when the function is executed to the blockchain, the contract will check w
     * `isHarvestEnabled` set to `YES`
 
 
-`refund()` - `[HTH]`
+`refundMyIcoInvestment()` - `[HTH]`
 * Vote to claim refund before ICO target is reached.
 * Execution result: 
   * Caller gets back ether
   * Reset balance of caller to `0`
 
-
-`isMinTokensReached()` - `[NE]`
-* Internal state function to indicate whether or not the minimum target of ICO is reached.
-
-`isMaxTokensReached()` - `[NE]`
-* Internal state function to indicate whether or not the maximum target of ICO is reached.
-
-
-`collectReturn()` - `[HTH]`
+`collectMyReturn()` - `[HTH]`
 * Action to claim ether back after the lifecycle of the HONG contract completes. (After freeze or harvest is triggered)
 * Condition required:
   * `isDistributionReady` is `YES`
 * Execution result: 
   * Token holders get ether back based on their token in proportion with total amount of tokens issued.
 
-`freeze()` - `[HTH]`
+`voteToFreezeFund()` - `[HTH]`
 * Vote to freeze the HONG fund.
 * Execution result: 
   * `votedFreeze[msg.sender]` increment by `balanceOf[WalletAddress]`.
@@ -95,7 +87,7 @@ Note: when the function is executed to the blockchain, the contract will check w
     * `isFreezeEnabled` is set to `YES`
 
 
-`unFreeze()` - `[HTH]`
+`voteToUnfreezeFund()` - `[HTH]`
 * Vote to cancel the freeze action. This function will be ineffective once the `freezeQuorum` is reached.
 * Condition required:
   * Caller has to vote for `freeze` before
@@ -109,16 +101,11 @@ Note: when the function is executed to the blockchain, the contract will check w
   * Ether `Balance` will be sent to external `WalletAddress`.
   
 
-`transfer(WalletAddress, Balance)` - `[HTH]`
+`transferMyTokens(WalletAddress, Balance)` - `[HTH]`
 * Token holders transfer token to other wallet address on Ethereum.
 * Execution result: 
   * `balanceOf[WalletAddress]` decrement by `Balance`
   * If the token holder has voted for `kickoff`, `freeze` and `harvest`, the votedQuorum will be deducted by amount of tokens to be transferred.
-
-
-`createTokenProxy(WalletAddress)` - `[HTH]`
-* Ether holder sends ether to exchange some HONG tokens.
-* Note: Ether holders can send ether to `ContractAddress` of the HONG address to purchase HONG tokens.
 
 
 `mgmtIssueBountyToken(WalletAddress)` - `[MB]`
