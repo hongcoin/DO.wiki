@@ -1,12 +1,9 @@
 ## Preparation
 
-Download the latest release of contract code from our [release page](https://github.com/hongcoin/DO/releases). The contract code is named `HongCoin_[version].sol`. 
+* Downlaod and install latest version of [Mist or Ethereum Wallet](https://github.com/ethereum/mist/releases)
+* Download the latest release of contract code from our [release page](https://github.com/hongcoin/DO/releases). The contract code is named `HongCoin_[version].sol`. 
 
 ## To deploy a new contract
-
-In order to deploy the contract, you will need to download a few things.
-* Mist, or Ethereum Wallet
-* Contract source code
 
 ### Steps
 1. Open Mist or Ethereum Wallet, switch to TESTNET mode.
