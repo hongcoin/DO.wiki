@@ -14,3 +14,4 @@
 ### Testing
 * [Calling for final round of technical review](https://github.com/hongcoin/DO/wiki/Calling-for-final-round-of-technical-review)
 * [Deploy your own HONG contract for testing](https://github.com/hongcoin/DO/wiki/Deploy-your-own-HONG-contract-for-testing)
+* [Test the Hong Contract with Ethereum Studio](https://github.com/hongcoin/DO/wiki/Test-the-Hong-Contract-with-Ethereum-Studio)
