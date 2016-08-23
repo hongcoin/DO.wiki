@@ -1,4 +1,5 @@
 ### About Project HONG
+* [Introduction](https://github.com/hongcoin/DO/wiki)
 * [ICO Period and Target](https://github.com/hongcoin/DO/wiki/ICO-Period-and-Target)
 * [Money flux in the HONG contract](https://github.com/hongcoin/DO/wiki/Money-flux-in-the-HONG-contract)
 * [Voting mechanism for The HONG](https://github.com/hongcoin/DO/wiki/Voting-mechanism-for-The-HONG)
