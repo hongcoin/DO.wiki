@@ -2,6 +2,9 @@
 
 The HONG is a 4-year project with the initiative of bringing Man + Machine together for a better management model of the fund. With the business logic defined with the smart contract, we are able to operate the fund with a transparent and management way.
 
+
+[[https://github.com/hongcoin/DO/blob/master/images/HONG_Lifecycle.png]]
+
 # Operation of the fund
 
 ## The key periods
