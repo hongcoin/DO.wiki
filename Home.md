@@ -43,8 +43,8 @@ Once the HONG community receives business plan submissions, management team will
 The HONG token holders will jointly decide whether to invest in projects that are on the whitelist. For each project, the HONG token holders who are in favor of a project will put a vote to support it within a 15-day voting period. The voting period for each project will be announced after it is whitelisted. The weight of the vote for each token holder is decided by the number of HONG tokens that he/she possesses. The quorum required for the HONG community to approve the intention of investment is 20% of total number of tokens issued. The result will be checked at the end of the voting period. If the voting result of a project reaches the quorum, the project will be proceeded to the next step. 
 
 There are some points that are worthy to be noticed.
-1. The voting in this step conducted off blockchain, which means the voter doesn't not need to vote through any blockchain operation. 
-2. The tokens possessed by a voter will not be locked after the voting. Instead, the HONG token holders can still trade or transfer their tokens right after the voting. 
+- The voting in this step conducted off blockchain, which means the voter doesn't not need to vote through any blockchain operation. 
+- The tokens possessed by a voter will not be locked after the voting. Instead, the HONG token holders can still trade or transfer their tokens right after the voting. 
 <br/>
 
 **Step F: Due diligence by management team**
