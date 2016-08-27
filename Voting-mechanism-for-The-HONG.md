@@ -24,7 +24,7 @@ There is `unfreeze()` function to let token holders change their decision after 
 
 At the final fiscal year, token holders can vote for `harvest()` to authorize Management Body to collect the reward from external projects to `ReturnAccount`.  The required quorum for passing this voting is 50% of all token issued.  After the fund is collected, management body will unlock the distribution feature to let all token holder collect their fund with `collectReturn()`.
 
-## Voting outside the Blockchain
+## Voting off the Blockchain
 
 We understand there is some storage limitation with Ethereum blockchain, and everyone needs to spend some Ether to write to the blockchain. We designed the system to have minimum and necessary effort to process with the blockchain. A web platform will be set up for all the off-blockchain voting, including projects voting, and some non-critical operations by the Management Body.
 
