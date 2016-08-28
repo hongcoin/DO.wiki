@@ -1,5 +1,23 @@
-_[This is a draft version. The content may change without prior notice before our final announcement. Check out at our Slack channel for latest information.]_
+### Token Price
 
+Token price is dynamically updated based on number of tokens sold issued. Early birds can get tokens with a relatively lower price.
+
+* 1st stage — 1.00 ETH for 100 Ħ, total 50M Ħ
+* 2nd stage — 1.05 ETH for 100 Ħ, total 50M Ħ
+* 3rd stage — 1.10 ETH for 100 Ħ, total 50M Ħ
+* 4th stage — 1.15 ETH for 100 Ħ, total 50M Ħ
+* 5th stage — 1.20 ETH for 100 Ħ, total 50M Ħ
+
+
+### The definition of keywords
+
+`minTarget`: 150M HONG Tokens
+
+`maxTarget`: 250M HONG Tokens
+
+
+
+### The flow
 
 The chart shows how we handle the fund in the ICO period, in different conditions.
 
