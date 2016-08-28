@@ -1,5 +1,3 @@
-_[This is a draft version. The content may change without prior notice before our final announcement. Check out at our Slack channel for latest information.]_
-
 # Abbreviation
 
 In the HONG smart contract, we defined 5 accounts that is managed by the HONG fund. These accounts are:
@@ -23,7 +21,7 @@ In the HONG smart contract, we defined 5 accounts that is managed by the HONG fu
 
 **Step D:** When a project is approved by voting in our web platform (outside the blockchain), management body will issue command to invest fund to external address.
 
-**Step E:** Any investment rewards will be sent to `HONGRewardWallet`.
+**Step E:** Any investment rewards will be sent to `RewardWallet`.
 
 **Step F:** At the final fiscal year, token holders can vote for `harvest()`. When `harvestQuorum` is met, all the remaining fund in `mainAccount`, `ManagementFeeWallet` and `RewardWallet` will be transferred to `ReturnWallet`.
 
@@ -44,7 +42,7 @@ All the fund invested will not be collected because there is no longer any `harv
 
 ### Why is there a `freeze` option for token holders?
 
-We enable this option to allow every token holder to monitor the performance of Management Body's work. This is an indicator of token holders' satisaction level.
+We enable this option to allow every token holder to monitor the performance of Management Body's work. This is an indicator of token holders' satisfaction level.
 
 
 
