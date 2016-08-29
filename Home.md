@@ -90,7 +90,7 @@ Fiscal year 4 is the harvest period of the HONG fund. As the same practice for F
 
 **Step K: Token holders to decide to start harvesting**
 <br>
-After fiscal year 4 starts, the token holders will vote to decide whether to start the harvesting process, which is to authorize the management team to start seeking exit options for the projects that are invested. The required quorum is 50% for this step. 
+After fiscal year 4 starts, the token holders will vote to decide whether to start the harvesting process, which is to authorize the management team to start seeking exit options for the projects that are invested. The required quorum is 20% for this step. 
 <br/>
 
 **Step L: Management team to seek project exit**
