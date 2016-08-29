@@ -23,7 +23,7 @@ More details about ICO are available at [Wiki page: _ICO-Period-and-Target_](htt
 ### Stage Two - Investment Period (FY1 to FY3)
 **Step B: Token holders to kickoff each of fiscal year 1 to 3 in this period**
 <br>
-After ICO ends, the HONG token holders will vote to kickoff the first fiscal year to commence the operation of the HONG fund. Once kickoff is approved by the token holders, the total management fee (8% in total for four years) will be reserved, and the management fee for FY1 will be allocated from the reserve to the management team. Before FY2 and FY3 starts, the HONG token holders will also vote to kickoff each fiscal year to authorize the management team to continue to operate the fund and allocate management fee for each year.
+After ICO ends, the HONG token holders will vote on blockchain to kickoff the first fiscal year to commence the operation of the HONG fund. Once kickoff is approved by the token holders, the total management fee (8% in total for four years) will be reserved, and the management fee for FY1 will be allocated from the reserve to the management team. Before FY2 and FY3 starts, the HONG token holders will also vote to kickoff each fiscal year to authorize the management team to continue to operate the fund and allocate management fee for each year.
 <br/>
 
 For all the quorums required for each voting activity, please visit [Wiki page: _Voting mechanism for The HONG_](https://github.com/hongcoin/DO/wiki/Voting-mechanism-for-The-HONG)
