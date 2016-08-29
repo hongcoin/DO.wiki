@@ -20,7 +20,7 @@ If token holders are not satisfied with performance of Management Body, they can
 
 There is `voteToUnfreezeFund()` function to let token holders change their decision after they vote for `freeze()`. This voting is only effective before `freezeQuorum` is met. Once `freezeQuorum` is met, all fund will be immediately transferred to `ReturnAccount`, which is an irreversible step. `voteToUnfreezeFund()` becomes meaningless after fund was frozen.
 
-**`voteToHarvestFund`** -- Target quorum: 50% of token issued
+**`voteToHarvestFund`** -- Target quorum: 20% of token issued
 
 At the final fiscal year, token holders can vote for `voteToHarvestFund()` to authorize Management Body to collect the reward from external projects to `ReturnAccount`. After the fund is collected, management body will unlock the distribution feature with `mgmtDistribute()` to let all token holder collect their fund with `collectMyReturn()`.
 
